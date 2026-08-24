@@ -2,6 +2,8 @@
 
 An AirPlay 2 protocol streaming tool for Android devices, specifically designed for connecting to HomePod series devices.
 
+![Demo](demo.png)
+
 ## Features
 
 - **Local Network Discovery**: Automatically discovers `_airplay._tcp` and `_raop._tcp` DNS-SD broadcasts, including HomePod devices on the same Wi-Fi network
