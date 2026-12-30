@@ -17,10 +17,10 @@
     <application
         android:allowBackup="false"
         android:icon="@mipmap/ic_launcher"
-        android:label="Air Strem"
+        android:label="Air Stream"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.AirStrem">
+        android:theme="@style/Theme.AirStream">
         <activity
             android:name=".MainActivity"
             android:exported="true">

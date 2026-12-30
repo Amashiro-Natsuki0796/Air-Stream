@@ -15,7 +15,7 @@ object RootAccess {
     /**
      * Prepares the AirMusic privileged REMOTE_SUBMIX companion. This is called
      * only after the user explicitly starts root mode, so the su prompt is never
-     * shown merely by opening Air Strem.
+     * shown merely by opening Air Stream.
      */
     fun prepareSystemMixService(): RootProbe {
         val command = """

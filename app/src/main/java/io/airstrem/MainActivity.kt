@@ -82,7 +82,7 @@ class MainActivity : Activity() {
             orientation = LinearLayout.VERTICAL
             setPadding(padding, padding, padding, padding)
             setBackgroundColor(getColor(R.color.surface))
-            addView(label("Air Strem", 28f))
+            addView(label("Air Stream", 28f))
             addView(label("AirPlay 2 audio to HomePod", 15f), margins(bottom = dp(14)))
             status = label("Preparing discovery", 14f)
             addView(status, margins(bottom = dp(10)))
@@ -167,7 +167,7 @@ class MainActivity : Activity() {
             isAllCaps = false
             setOnClickListener { openBatteryOptimizationSettings() }
         })
-        addView(label("Allow Air Strem to run unrestricted so Android does not interrupt a long casting session.", 12f))
+        addView(label("Allow Air Stream to run unrestricted so Android does not interrupt a long casting session.", 12f))
         updateBatteryOptimizationStatus()
     }
 
@@ -178,7 +178,7 @@ class MainActivity : Activity() {
         batteryOptimizationLabel.text = if (ignored) {
             "Status: ignored by battery optimization (recommended)"
         } else {
-            "Status: battery optimization is still enabled for Air Strem"
+            "Status: battery optimization is still enabled for Air Stream"
         }
     }
 
@@ -191,7 +191,7 @@ class MainActivity : Activity() {
         val target = candidates.firstOrNull { it.resolveActivity(packageManager) != null }
         if (target != null) {
             startActivity(target)
-            status.text = "Find Air Strem and allow unrestricted battery use"
+            status.text = "Find Air Stream and allow unrestricted battery use"
         } else {
             status.text = "This device does not expose battery optimization settings"
         }

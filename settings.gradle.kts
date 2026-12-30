@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AirStrem"
+rootProject.name = "AirStream"
 include(":app")

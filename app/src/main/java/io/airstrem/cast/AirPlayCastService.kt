@@ -165,7 +165,7 @@ class AirPlayCastService : Service() {
         manager.createNotificationChannel(NotificationChannel(CHANNEL_ID, "AirPlay casting", NotificationManager.IMPORTANCE_LOW))
         return Notification.Builder(this, CHANNEL_ID)
             .setSmallIcon(R.drawable.ic_stat_cast)
-            .setContentTitle("Air Strem")
+            .setContentTitle("Air Stream")
             .setContentText(text)
             .setCategory(Notification.CATEGORY_TRANSPORT)
             .setOngoing(true)
@@ -180,7 +180,7 @@ class AirPlayCastService : Service() {
         Handler(Looper.getMainLooper()).post { Toast.makeText(this, text, Toast.LENGTH_LONG).show() }
         val error = Notification.Builder(this, CHANNEL_ID)
             .setSmallIcon(android.R.drawable.stat_notify_error)
-            .setContentTitle("Air Strem root capture failed")
+            .setContentTitle("Air Stream root capture failed")
             .setContentText(text)
             .setStyle(Notification.BigTextStyle().bigText(text))
             .setAutoCancel(true)
